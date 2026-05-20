@@ -1,0 +1,40 @@
+{
+  "name": "@jecruz/pi-fubar",
+  "version": "0.1.0",
+  "description": "Autonomous review-fix loop for pi. Find → Update → Build → Analyze → Repeat with subagent orchestration.",
+  "keywords": [
+    "pi-package",
+    "pi-extension",
+    "pi-coding-agent",
+    "code-review",
+    "fubar",
+    "refactor",
+    "autonomous",
+    "subagent",
+    "fix-loop"
+  ],
+  "license": "MIT",
+  "author": "Jeffrey Cruz",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jecruz/pi-fubar.git"
+  },
+  "pi": {
+    "extensions": [
+      "./index.ts"
+    ],
+    "agents": [
+      "./agents/fixer.md"
+    ]
+  },
+  "files": [
+    "index.ts",
+    "README.md",
+    "LICENSE",
+    "agents/"
+  ],
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*",
+    "typebox": "*"
+  }
+}
